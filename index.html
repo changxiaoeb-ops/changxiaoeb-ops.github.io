@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>chain 的小游戏</title>
+<meta name="description" content="chain 做的小游戏合集，点图标就能玩。">
+<link rel="icon" href="games/kaoyu/icon.svg" type="image/svg+xml">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{min-height:100%}
+  body{
+    background:#1e110a radial-gradient(ellipse at 50% -10%,#5a2c15 0%,#2e1a0f 55%,#1e110a 100%) fixed;
+    color:#fff4e2;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+    padding:calc(28px + env(safe-area-inset-top)) 20px calc(40px + env(safe-area-inset-bottom));
+  }
+  header{text-align:center;margin-bottom:28px}
+  h1{font-size:26px;letter-spacing:2px;color:#ffd25a;text-shadow:0 2px 12px rgba(240,138,44,.45)}
+  header p{margin-top:8px;font-size:14px;color:#e7c9a3;opacity:.85}
+  .grid{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));
+    gap:24px 18px;max-width:720px;margin:0 auto;
+  }
+  .game{display:flex;flex-direction:column;align-items:center;text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent}
+  .icon{
+    position:relative;width:96px;height:96px;border-radius:22px;overflow:hidden;
+    box-shadow:0 6px 18px rgba(0,0,0,.5),0 0 0 2px rgba(255,210,90,.18);
+    transition:transform .15s;
+  }
+  .icon img{display:block;width:100%;height:100%}
+  .game:active .icon{transform:scale(.93)}
+  .num{
+    position:absolute;top:6px;left:6px;min-width:22px;height:22px;padding:0 6px;border-radius:11px;
+    background:#c8321f;color:#fff;font-size:13px;font-weight:700;line-height:22px;text-align:center;
+    box-shadow:0 1px 4px rgba(0,0,0,.4)
+  }
+  .name{margin-top:10px;font-size:14px;text-align:center;line-height:1.35}
+  .soon .icon{background:rgba(255,244,226,.06);border:2px dashed rgba(255,210,90,.35);box-shadow:none;display:flex;align-items:center;justify-content:center;font-size:36px;color:rgba(255,210,90,.5)}
+  .soon .name{opacity:.55}
+  footer{text-align:center;margin-top:44px;font-size:12px;color:#a8835e}
+</style>
+</head>
+<body>
+<header>
+  <h1>🎮 chain 的小游戏</h1>
+  <p>点图标就能玩，手机电脑都可以</p>
+</header>
+
+<main class="grid">
+  <!-- ====== 游戏列表：加新游戏就复制下面一整块 <a>...</a>，改编号、文件夹名和游戏名 ====== -->
+
+  <a class="game" href="games/kaoyu/">
+    <div class="icon"><img src="games/kaoyu/icon.svg" alt="夜市烤鱼大作战"><span class="num">1</span></div>
+    <div class="name">夜市烤鱼大作战</div>
+  </a>
+
+  <!-- ====== 游戏列表结束 ====== -->
+
+  <div class="game soon">
+    <div class="icon">+</div>
+    <div class="name">下一款敬请期待</div>
+  </div>
+</main>
+
+<footer>持续更新中</footer>
+</body>
+</html>
